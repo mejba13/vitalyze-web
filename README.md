@@ -1,5 +1,8 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+<img width="1962" height="1426" alt="intro" src="https://github.com/user-attachments/assets/3f440d30-7916-48c9-bdb2-bfca4ba53709" />
+
+
 ## Getting Started
 
 First, run the development server:
